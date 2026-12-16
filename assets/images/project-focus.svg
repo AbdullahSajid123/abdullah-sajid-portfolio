@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" fill="none">
+  <rect width="700" height="480" fill="#29253A"/>
+  <circle cx="593" cy="83" r="139" fill="#B7A5FF" fill-opacity=".11"/>
+  <circle cx="126" cy="401" r="160" fill="#B6F278" fill-opacity=".06"/>
+  <rect x="68" y="59" width="564" height="361" rx="12" fill="#11131D" stroke="#FFFFFF" stroke-opacity=".14"/>
+  <path d="M68 104h564" stroke="#FFFFFF" stroke-opacity=".1"/>
+  <circle cx="91" cy="82" r="5" fill="#FE8C83"/><circle cx="108" cy="82" r="5" fill="#F4CA76"/><circle cx="125" cy="82" r="5" fill="#B6F278"/>
+  <rect x="91" y="127" width="127" height="270" rx="5" fill="#171A25"/>
+  <rect x="108" y="146" width="86" height="7" rx="3.5" fill="#E9E8F0"/>
+  <rect x="108" y="177" width="75" height="5" rx="2.5" fill="#73788B"/>
+  <rect x="108" y="199" width="86" height="5" rx="2.5" fill="#73788B"/>
+  <rect x="108" y="221" width="66" height="5" rx="2.5" fill="#73788B"/>
+  <rect x="108" y="253" width="88" height="36" rx="4" fill="#B6F278"/>
+  <text x="120" y="276" fill="#20261B" font-family="Arial,sans-serif" font-size="12" font-weight="700">+ New task</text>
+  <text x="245" y="151" fill="#F1F0F6" font-family="Arial,sans-serif" font-size="23" font-weight="700">Plan a little study.</text>
+  <text x="246" y="175" fill="#9699A8" font-family="Arial,sans-serif" font-size="11">One task at a time.</text>
+  <rect x="245" y="197" width="351" height="113" rx="7" fill="#1C202C" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <text x="263" y="222" fill="#AAAEBB" font-family="Arial,sans-serif" font-size="10">TODAY'S STUDY PLAN</text>
+  <text x="263" y="253" fill="#F1F0F6" font-family="Arial,sans-serif" font-size="18" font-weight="600">Finish today's homework</text>
+  <rect x="263" y="271" width="273" height="5" rx="2.5" fill="#303342"/>
+  <rect x="263" y="271" width="191" height="5" rx="2.5" fill="#B6F278"/>
+  <text x="550" y="276" fill="#B6F278" font-family="monospace" font-size="10">70%</text>
+  <rect x="245" y="329" width="166" height="49" rx="6" fill="#1C202C" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <circle cx="271" cy="353" r="10" stroke="#B7A5FF" stroke-width="3"/>
+  <text x="291" y="350" fill="#E6E5ED" font-family="Arial,sans-serif" font-size="10">Study time</text>
+  <text x="291" y="366" fill="#868A99" font-family="Arial,sans-serif" font-size="9">A little every day</text>
+  <rect x="430" y="329" width="166" height="49" rx="6" fill="#1C202C" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <circle cx="457" cy="353" r="10" stroke="#B6F278" stroke-width="3"/>
+  <text x="477" y="350" fill="#E6E5ED" font-family="Arial,sans-serif" font-size="10">Take a break</text>
+  <text x="477" y="366" fill="#868A99" font-family="Arial,sans-serif" font-size="9">Rest matters too</text>
+</svg>

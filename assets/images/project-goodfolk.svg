@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" fill="none">
+  <rect width="700" height="480" fill="#342A2C"/>
+  <circle cx="83" cy="91" r="154" fill="#FFA77D" fill-opacity=".11"/>
+  <circle cx="594" cy="409" r="173" fill="#B6F278" fill-opacity=".06"/>
+  <rect x="82" y="52" width="536" height="376" rx="12" fill="#F7F1E8"/>
+  <rect x="82" y="52" width="536" height="49" rx="12" fill="#F7F1E8"/>
+  <path d="M82 100h536" stroke="#E4DDD2"/>
+  <text x="107" y="82" fill="#292729" font-family="Arial,sans-serif" font-size="17" font-weight="700">student space<span fill="#E9855C">.</span></text>
+  <text x="430" y="81" fill="#645B58" font-family="Arial,sans-serif" font-size="10">STUDENTS</text>
+  <text x="506" y="81" fill="#645B58" font-family="Arial,sans-serif" font-size="10">ABOUT</text>
+  <text x="112" y="153" fill="#322E2C" font-family="Georgia,serif" font-size="31">A little about</text>
+  <text x="112" y="187" fill="#322E2C" font-family="Georgia,serif" font-size="31">our students.</text>
+  <text x="113" y="215" fill="#7C716C" font-family="Arial,sans-serif" font-size="11">A simple page for sharing profiles and interests.</text>
+  <rect x="113" y="238" width="140" height="31" rx="15.5" fill="#292729"/>
+  <text x="137" y="258" fill="#F7F1E8" font-family="Arial,sans-serif" font-size="10">View profiles  →</text>
+  <rect x="112" y="295" width="143" height="103" rx="6" fill="#EFC29F"/>
+  <circle cx="183" cy="334" r="25" fill="#E8A27B"/>
+  <path d="M154 365c4-19 14-26 29-26s25 7 29 26" fill="#6F6854"/>
+  <text x="125" y="385" fill="#3B3530" font-family="Arial,sans-serif" font-size="8" font-weight="700">STUDENT PROFILE</text>
+  <rect x="270" y="295" width="143" height="103" rx="6" fill="#D9D5B8"/>
+  <circle cx="341" cy="334" r="25" fill="#AF7158"/>
+  <path d="M312 365c4-19 14-26 29-26s25 7 29 26" fill="#476A58"/>
+  <text x="283" y="385" fill="#3B3530" font-family="Arial,sans-serif" font-size="8" font-weight="700">STUDENT PROFILE</text>
+  <rect x="428" y="295" width="143" height="103" rx="6" fill="#E6D6C7"/>
+  <circle cx="499" cy="334" r="25" fill="#D59872"/>
+  <path d="M470 365c4-19 14-26 29-26s25 7 29 26" fill="#705B66"/>
+  <text x="441" y="385" fill="#3B3530" font-family="Arial,sans-serif" font-size="8" font-weight="700">STUDENT PROFILE</text>
+</svg>

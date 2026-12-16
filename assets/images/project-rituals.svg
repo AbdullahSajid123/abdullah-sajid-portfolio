@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" fill="none">
+  <rect width="700" height="480" fill="#202F2A"/>
+  <circle cx="594" cy="101" r="154" fill="#B6F278" fill-opacity=".08"/>
+  <circle cx="97" cy="402" r="145" fill="#B7A5FF" fill-opacity=".08"/>
+  <rect x="114" y="46" width="472" height="389" rx="21" fill="#111B19" stroke="#FFFFFF" stroke-opacity=".15"/>
+  <rect x="128" y="60" width="444" height="361" rx="14" fill="#17231F"/>
+  <text x="161" y="101" fill="#EFF2E9" font-family="Arial,sans-serif" font-size="15" font-weight="700">study habits</text>
+  <text x="510" y="100" fill="#969E93" font-family="Arial,sans-serif" font-size="9">A NEW DAY</text>
+  <text x="161" y="155" fill="#F1F3EA" font-family="Georgia,serif" font-size="26">Small steps count.</text>
+  <text x="162" y="179" fill="#A2AA9F" font-family="Arial,sans-serif" font-size="10">A little study at a time.</text>
+  <rect x="160" y="205" width="380" height="53" rx="7" fill="#202F28" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <circle cx="187" cy="231" r="10" stroke="#B6F278" stroke-width="2"/>
+  <path d="m182 231 4 4 7-8" stroke="#B6F278" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="211" y="228" fill="#E8EBE1" font-family="Arial,sans-serif" font-size="11">Read a few pages</text>
+  <text x="211" y="244" fill="#899287" font-family="Arial,sans-serif" font-size="9">A little progress is good</text>
+  <text x="510" y="236" fill="#B6F278" font-family="Arial,sans-serif" font-size="9">DONE</text>
+  <rect x="160" y="269" width="380" height="53" rx="7" fill="#202F28" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <circle cx="187" cy="295" r="10" stroke="#B6F278" stroke-width="2"/>
+  <path d="m182 295 4 4 7-8" stroke="#B6F278" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="211" y="292" fill="#E8EBE1" font-family="Arial,sans-serif" font-size="11">Review today's notes</text>
+  <text x="211" y="308" fill="#899287" font-family="Arial,sans-serif" font-size="9">Take it at your own pace</text>
+  <text x="510" y="300" fill="#B6F278" font-family="Arial,sans-serif" font-size="9">DONE</text>
+  <rect x="160" y="333" width="380" height="53" rx="7" fill="#202F28" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <circle cx="187" cy="359" r="10" stroke="#77847A" stroke-width="2"/>
+  <text x="211" y="356" fill="#E8EBE1" font-family="Arial,sans-serif" font-size="11">Take a short break</text>
+  <text x="211" y="372" fill="#899287" font-family="Arial,sans-serif" font-size="9">Rest helps you recharge</text>
+  <text x="505" y="364" fill="#899287" font-family="Arial,sans-serif" font-size="9">NOT YET</text>
+  <text x="163" y="405" fill="#9BA294" font-family="monospace" font-size="9">A KINDER STREAK: 4 DAYS</text>
+  <path d="M337 401h197" stroke="#344238" stroke-width="3" stroke-linecap="round"/>
+  <path d="M337 401h121" stroke="#B6F278" stroke-width="3" stroke-linecap="round"/>
+</svg>
