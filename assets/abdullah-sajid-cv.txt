@@ -1,0 +1,30 @@
+ABDULLAH SAJID
+Aspiring Web Developer
+
+This is an editable starter, not a finished resume. Replace the sample
+sections with your own details, export the result as a PDF, and update the
+Download CV link in index.html.
+
+CONTACT
+Email: add your email address
+Portfolio: add your published portfolio URL
+LinkedIn: add your profile URL if you use it
+GitHub: add your profile URL if you use it
+
+PROFILE
+I am learning web development and practicing HTML, CSS, and JavaScript.
+Replace this summary with your own words before sharing your resume.
+
+EDUCATION
+Hadaf College
+Peshawar Model School
+Add your study years or qualifications if you want to include them.
+
+SKILLS
+HTML basics
+CSS basics
+JavaScript basics
+Learning responsive layouts
+
+PROJECTS
+Add projects you have completed, with a short description and link.
